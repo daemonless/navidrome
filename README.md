@@ -18,13 +18,13 @@ Modern Music Server and Streamer compatible with Subsonic/Airsonic.
 | **Source** | [https://www.navidrome.org/](https://www.navidrome.org/) |
 | **Website** | [https://www.navidrome.org/](https://www.navidrome.org/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` / `pkg` | **Upstream Binary**. Built from official release. | Most users — recommended. |
-| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
+## First run
+
+If no configuration file exists when the container starts, it will generate an initial default
+config file at `/config/config.toml`.
 
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -119,6 +119,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **Navidrome** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install navidrome
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -170,11 +178,11 @@ Open `http://<server>:4533` from another machine (the server's own browser can't
 |------|----------|-------------|
 | `4533` | TCP | Web UI |
 
-## First run
-
-If no configuration file exists when the container starts, it will generate an initial default
-config file at `/config/config.toml`.
-
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` / `pkg` | **Upstream Binary**. Built from official release. | Most users — recommended. |
+| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
 
 **Architectures:** amd64, aarch64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
