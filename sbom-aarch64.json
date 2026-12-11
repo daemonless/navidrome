@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-07T00:38:52Z",
+  "generated": "2026-12-11T23:54:53Z",
   "image": "navidrome",
   "tags": {
     "pkg-aarch64": {
       "app_version": "0.64.2_3",
       "arch": "aarch64",
-      "generated": "2026-12-07T00:36:49Z",
+      "generated": "2026-12-11T23:52:39Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1243,7 +1243,7 @@
     "pkg-latest-aarch64": {
       "app_version": "0.64.2_3",
       "arch": "aarch64",
-      "generated": "2026-12-07T00:36:53Z",
+      "generated": "2026-12-11T23:52:43Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1547,7 +1547,7 @@
               "MIT"
             ],
             "name": "fontconfig",
-            "version": "2.18.3_1,1"
+            "version": "2.18.4,1"
           },
           {
             "licenses": [
@@ -1615,7 +1615,7 @@
               "MIT"
             ],
             "name": "harfbuzz",
-            "version": "15.0.0_1"
+            "version": "15.2.0_1"
           },
           {
             "licenses": [
@@ -1912,7 +1912,7 @@
               "BSD3CLAUSE"
             ],
             "name": "svt-av1",
-            "version": "4.3.0"
+            "version": "4.3.1"
           },
           {
             "licenses": [
