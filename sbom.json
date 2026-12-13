@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T17:28:34Z",
+  "generated": "2026-12-13T23:00:54Z",
   "image": "navidrome",
   "tags": {
     "pkg-amd64": {
@@ -1246,9 +1246,9 @@
       }
     },
     "pkg-latest-amd64": {
-      "app_version": "0.64.2_3",
+      "app_version": "0.64.2_4",
       "arch": "amd64",
-      "generated": "2026-12-01T09:17:31Z",
+      "generated": "2026-12-13T23:00:01Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1313,7 +1313,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -1432,7 +1432,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -1453,7 +1453,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -1552,7 +1552,7 @@
               "MIT"
             ],
             "name": "fontconfig",
-            "version": "2.18.3_1,1"
+            "version": "2.18.4,1"
           },
           {
             "licenses": [
@@ -1620,7 +1620,7 @@
               "MIT"
             ],
             "name": "harfbuzz",
-            "version": "15.0.0_1"
+            "version": "15.2.0_1"
           },
           {
             "licenses": [
@@ -1650,14 +1650,14 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
               "LGPL20+"
             ],
             "name": "lame",
-            "version": "4.0_1"
+            "version": "4.1"
           },
           {
             "licenses": [
@@ -1773,7 +1773,7 @@
               "LGPL3+"
             ],
             "name": "libunistring",
-            "version": "1.4.2_1"
+            "version": "1.5"
           },
           {
             "licenses": [
@@ -1815,14 +1815,14 @@
               "LGPL21"
             ],
             "name": "mpg123",
-            "version": "1.33.7_1"
+            "version": "1.34.0"
           },
           {
             "licenses": [
               "GPLv3"
             ],
             "name": "navidrome",
-            "version": "0.64.2_3"
+            "version": "0.64.2_4"
           },
           {
             "licenses": [
@@ -1837,7 +1837,7 @@
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -1917,7 +1917,7 @@
               "BSD3CLAUSE"
             ],
             "name": "svt-av1",
-            "version": "4.3.0"
+            "version": "4.3.1"
           },
           {
             "licenses": [
@@ -1961,7 +1961,7 @@
               "BSD3CLAUSE"
             ],
             "name": "zstd",
-            "version": "1.5.7_3"
+            "version": "1.6.0_1"
           }
         ],
         "go": [
@@ -2453,7 +2453,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.27.4"
+            "version": "v1.27.5"
           }
         ],
         "java": [],
