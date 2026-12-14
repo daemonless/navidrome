@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-11T23:54:53Z",
+  "generated": "2026-12-14T03:55:21Z",
   "image": "navidrome",
   "tags": {
     "pkg-aarch64": {
       "app_version": "0.64.2_3",
       "arch": "aarch64",
-      "generated": "2026-12-11T23:52:39Z",
+      "generated": "2026-12-14T03:53:04Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1243,7 +1243,7 @@
     "pkg-latest-aarch64": {
       "app_version": "0.64.2_3",
       "arch": "aarch64",
-      "generated": "2026-12-11T23:52:43Z",
+      "generated": "2026-12-14T03:53:09Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
