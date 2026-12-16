@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-14T03:55:21Z",
+  "generated": "2026-12-16T12:27:59Z",
   "image": "navidrome",
   "tags": {
     "pkg-aarch64": {
-      "app_version": "0.64.2_3",
+      "app_version": "0.64.2_4",
       "arch": "aarch64",
-      "generated": "2026-12-14T03:53:04Z",
+      "generated": "2026-12-16T12:25:39Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -579,7 +579,7 @@
               "GPLv3"
             ],
             "name": "navidrome",
-            "version": "0.64.2_3"
+            "version": "0.64.2_4"
           },
           {
             "licenses": [
@@ -1205,7 +1205,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.27.4"
+            "version": "v1.27.5"
           }
         ],
         "java": [],
@@ -1243,7 +1243,7 @@
     "pkg-latest-aarch64": {
       "app_version": "0.64.2_3",
       "arch": "aarch64",
-      "generated": "2026-12-14T03:53:09Z",
+      "generated": "2026-12-16T12:25:42Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
