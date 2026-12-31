@@ -3,7 +3,7 @@ name: navidrome
 x-daemonless:
   title: "Navidrome"
   icon: ":material-apps:"  # https://pictogrammers.com/library/mdi/ (material-) or https://simpleicons.org/ (simple-)
-  category: "Media Servers"
+  category: "Media & Photos"
   description: "Modern Music Server and Streamer compatible with Subsonic/Airsonic."
   upstream_url: "https://www.navidrome.org/"
   web_url: "https://www.navidrome.org/"
